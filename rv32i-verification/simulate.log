@@ -1,0 +1,48 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+UVM_INFO xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+----------------------------------------------------------------
+(C) 2013-2014 NVIDIA Corporation
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2007-2014 Mentor Graphics Corporation
+
+
+----------------------------------------------------------------
+
+UVM_INFO @ 0: reporter [RNTST] Running test cpu_test...
+UVM_INFO xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO xlnx_uvm_package.sv(19968) @ 900936000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO tb_rv32i_mc_uvm.sv(382) @ 900936000: uvm_test_top.env.cov [COV] Total Functional Coverage: 100.00%
+UVM_INFO tb_rv32i_mc_uvm.sv(383) @ 900936000: uvm_test_top.env.cov [COV_DETAIL]  - [cp_opcode]    : 100.00%
+UVM_INFO tb_rv32i_mc_uvm.sv(384) @ 900936000: uvm_test_top.env.cov [COV_DETAIL]  - [cp_funct3]    : 100.00%
+UVM_INFO tb_rv32i_mc_uvm.sv(385) @ 900936000: uvm_test_top.env.cov [COV_DETAIL]  - [cp_rd]        : 100.00%
+UVM_INFO tb_rv32i_mc_uvm.sv(386) @ 900936000: uvm_test_top.env.cov [COV_DETAIL]  - [cp_imm_edge]  : 100.00%
+UVM_INFO tb_rv32i_mc_uvm.sv(387) @ 900936000: uvm_test_top.env.cov [COV_DETAIL]  - [cx_instr_edge]: 100.00%
+UVM_INFO xlnx_uvm_package.sv(13673) @ 900936000: reporter [UVM/REPORT/SERVER] [UVM/RELNOTES]     1
+[UVM/COMP/NAMECHECK]     1
+[TEST_DONE]     1
+[RNTST]     1
+[COV_DETAIL]     5
+[COV]     1
+** Report counts by id
+UVM_FATAL :    0
+UVM_ERROR :    0
+UVM_WARNING :    0
+UVM_INFO :   10
+** Report counts by severity
+
+--- UVM Report Summary ---
+
+
+$finish called at time : 900936 ns : File "xlnx_uvm_package.sv" Line 18699

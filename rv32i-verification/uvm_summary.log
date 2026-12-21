@@ -1,0 +1,12 @@
+UVM_INFO ./tb/tb_rv32i.sv(745) @ 30000030 ns: uvm_test_top.env.cov [COV] ****************** Coverage Report ******************
+UVM_INFO ./tb/tb_rv32i.sv(749) @ 30000030 ns: uvm_test_top.env.cov [COV] Overall = 100.0%
+UVM_INFO ./tb/tb_rv32i.sv(753) @ 30000030 ns: uvm_test_top.env.cov [COV] Instruction Coverage = 100.0%
+UVM_INFO ./tb/tb_rv32i.sv(758) @ 30000030 ns: uvm_test_top.env.cov [COV] Edge Case Coverage = 100.0%
+UVM_INFO ./tb/tb_rv32i.sv(763) @ 30000030 ns: uvm_test_top.env.cov [COV] x0 Coverage = 100.0%
+UVM_INFO ./tb/tb_rv32i.sv(780) @ 30000030 ns: uvm_test_top.env.cov [COV] *****************************************************
+UVM_INFO ./tb/tb_rv32i.sv(477) @ 30000030 ns: uvm_test_top.env.scb [SCB] R/I PASS count = 1000000
+UVM_INFO ./tb/tb_rv32i.sv(481) @ 30000030 ns: uvm_test_top.env.scb [SCB] R/I FAIL count = 0
+UVM_INFO :   34
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
