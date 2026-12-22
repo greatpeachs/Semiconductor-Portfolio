@@ -1,0 +1,11 @@
+Command: synth_design -top digital_clock_top -part xc7a35tcpg236-1
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      4.611        0.000                      0                  388        0.171        0.000                      0                  388        4.500        0.000                       0                   295  
+
+
+All user specified timing constraints are met.
+WARNING: [DRC CFGBVS-1] Missing CFGBVS and CONFIG_VOLTAGE Design Properties: Neither the CFGBVS nor CONFIG_VOLTAGE voltage property is set in the current_design.  Configuration bank voltage select (CFGBVS) must be set to VCCO or GND, and CONFIG_VOLTAGE must be set to the correct configuration voltage, in order to determine the I/O voltage support for the pins in bank 0.  It is suggested to specify these either using the 'Edit Device Properties' function in the GUI or directly in the XDC file using the following syntax:
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+write_bitstream completed successfully
